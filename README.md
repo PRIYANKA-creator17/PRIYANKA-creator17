@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**PRIYANKA-creator17/PRIYANKA-creator17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Priyanka H A
 
-Here are some ideas to get you started:
+**AI Engineer · Agentic Systems · LLM Evaluation · AI Safety**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I engineer AI-powered systems at the intersection of generative AI, software engineering and AI reliability.
+
+My professional experience spans enterprise agentic workflows, multi-agent orchestration, full-stack development, production engineering, automated LLM evaluation and adversarial testing.
+
+My research interests include AI alignment, reliable language models, hallucination mitigation and energy-efficient neural architectures.
+
+## Areas of Expertise
+
+- **Applied AI:** Agentic workflows, RAG, multimodal AI and LLM integration.
+- **AI Reliability:** Red teaming, adversarial testing, evaluation harnesses and structured validation.
+- **Software Engineering:** Python, FastAPI, PostgreSQL, browser automation and production debugging.
+- **AI Research:** Transformer architectures, model fine-tuning, alignment and Spiking Neural Networks.
+
+## Background
+
+- AI Engineer at Anniyam Payment Solutions.
+- Former AI Red Team Engineer at ARAM Algorithm.
+- Integrated M.Tech in Computer Science and Engineering — VIT Chennai.
+- Oracle Cloud Infrastructure Generative AI Professional.
+- Ranked 22nd globally in HackAPrompt 1.0.
